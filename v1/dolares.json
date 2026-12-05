@@ -1,0 +1,51 @@
+[
+ {
+  "casa": "blue",
+  "nombre": "Blue",
+  "compra": 1640,
+  "venta": 1660,
+  "actualizado": "2026-12-04T21:00:00.000Z"
+ },
+ {
+  "casa": "bolsa",
+  "nombre": "Bolsa",
+  "compra": 1641.9,
+  "venta": 1659.4,
+  "actualizado": "2026-12-04T21:00:00.000Z"
+ },
+ {
+  "casa": "contadoconliqui",
+  "nombre": "Contado con liquidación",
+  "compra": 1746.8,
+  "venta": 1749.1,
+  "actualizado": "2026-12-04T21:00:00.000Z"
+ },
+ {
+  "casa": "cripto",
+  "nombre": "Cripto",
+  "compra": 1735.79,
+  "venta": 1744.69,
+  "actualizado": "2026-12-04T21:00:00.000Z"
+ },
+ {
+  "casa": "mayorista",
+  "nombre": "Mayorista",
+  "compra": 1612,
+  "venta": 1621,
+  "actualizado": "2026-12-04T16:00:00.000Z"
+ },
+ {
+  "casa": "oficial",
+  "nombre": "Oficial",
+  "compra": 1595,
+  "venta": 1645,
+  "actualizado": "2026-12-04T18:00:00.000Z"
+ },
+ {
+  "casa": "tarjeta",
+  "nombre": "Tarjeta",
+  "compra": 2073.5,
+  "venta": 2138.5,
+  "actualizado": "2026-12-04T18:00:00.000Z"
+ }
+]

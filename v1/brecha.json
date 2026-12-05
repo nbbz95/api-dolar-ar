@@ -1,0 +1,32 @@
+[
+ {
+  "casa": "blue",
+  "venta": 1660,
+  "brecha_pct": 0.91
+ },
+ {
+  "casa": "bolsa",
+  "venta": 1659.4,
+  "brecha_pct": 0.88
+ },
+ {
+  "casa": "contadoconliqui",
+  "venta": 1749.1,
+  "brecha_pct": 6.33
+ },
+ {
+  "casa": "cripto",
+  "venta": 1744.69,
+  "brecha_pct": 6.06
+ },
+ {
+  "casa": "mayorista",
+  "venta": 1621,
+  "brecha_pct": -1.46
+ },
+ {
+  "casa": "tarjeta",
+  "venta": 2138.5,
+  "brecha_pct": 30.0
+ }
+]
